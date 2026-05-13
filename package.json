@@ -1,0 +1,23 @@
+{
+  "name": "bale-movie-bot",
+  "version": "1.0.0",
+  "description": "Professional Bale movie download bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "crawl": "node crawler.js"
+  },
+  "keywords": [
+    "bale",
+    "bot",
+    "movie",
+    "downloader"
+  ],
+  "author": "Hamidreza",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
