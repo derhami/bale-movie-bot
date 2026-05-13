@@ -16,3 +16,4 @@
 npm install
 "# bale-movie-bot" 
 "# bale-movie-bot" 
+"# bale-movie-bot" 
